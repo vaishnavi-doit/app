@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAMS - Projects</title>
+  <link rel="stylesheet" href="projects.css" />
+  <script>
+    // 🔐 Redirect if not logged in
+    if (localStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>DAMS</h2>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="submission.html">Submissions</a>
+        <a href="reports.html">Reports</a>
+        <a href="#" onclick="logout()">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="top-bar">
+        <input type="text" id="projectName" placeholder="Enter project name" />
+        <button id="addProjectBtn">+ Add Project</button>
+      </div>
+
+      <div id="projectGrid" class="grid-container">
+        <!-- Projects will appear here -->
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    function logout() {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>

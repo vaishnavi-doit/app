@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submitted Reports</title>
+  <link rel="stylesheet" href="submission.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="milestone.html" class="nav-btn">← Back</a>
+    <div class="nav-links">
+      <a href="submission.html" class="nav-link">New Submission</a>
+      <a href="#" class="nav-link">Dashboard</a>
+      <a href="#" class="nav-link">Actions</a>
+    </div>
+  </nav>
+
+  <div class="container glass">
+    <h3>Submitted Reports</h3>
+    <input type="text" id="searchInput" placeholder="Search by drawing name..." />
+    <button id="exportBtn">Export to CSV</button>
+
+    <!-- ✅ Add this table here -->
+    <div class="table-wrapper">
+      <table class="submissions-table">
+        <thead>
+          <tr>
+            <th>Drawing Name</th>
+            <th>Firm</th>
+            <th>Station</th>
+            <th>Submission Date</th>
+            <th>Target Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="submissionsTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="submissions.js" defer></script>
+</body>
+</html>

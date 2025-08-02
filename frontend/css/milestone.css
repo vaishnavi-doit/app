@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: rgba(11, 31, 77, 0.6);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+
+.sidebar h2 {
+  margin-bottom: 2rem;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.sidebar nav a {
+  color: #cce0ff;
+  text-decoration: none;
+  margin: 1rem 0;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 8px #66b2ff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  overflow-y: auto;
+}
+
+.top-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.top-bar input {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.top-bar input::placeholder {
+  color: #ddd;
+}
+
+#addMilestoneBtn {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+#addMilestoneBtn:hover {
+  background-color: #005fa3;
+  box-shadow: 0 0 12px #66b2ff;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.milestone-card {
+  background: rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  padding: 1rem;
+  border-radius: 12px;
+  position: relative;
+  transition: 0.3s;
+  cursor: pointer;
+  color: #fff;
+  min-height: 200px;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.milestone-card:hover {
+  box-shadow: 0 0 12px #66b2ff;
+  transform: scale(1.02);
+}
+
+.milestone-name {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.details {
+  font-size: 0.9rem;
+  margin: 0.2rem 0;
+  color: #ddd;
+}
+
+.card-actions {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 6px;
+  z-index: 1;
+}
+
+.card-actions button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 2px;
+}

@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --navy: #002b5c;
+  --light-blue: #e6f0ff;
+  --hover-blue: #0059b3;
+  --accent-blue: #cce0ff;
+  --white: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.3);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #cce0ff, #e6f0ff);
+  margin: 0;
+  padding: 0;
+  color: var(--navy);
+}
+
+/* 🔷 Navbar */
+.navbar {
+  background-color: var(--navy);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  width: 25%;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #cce0ff;
+  text-shadow: 0 0 8px #cce0ff;
+}
+
+/* 🧊 Glass Container */
+.container.glass {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 16px;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+/* 📋 Card */
+.card {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h3 {
+  margin-bottom: 1rem;
+  color: var(--navy);
+}
+
+.station-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+input:focus, select:focus {
+  border-color: var(--navy);
+  box-shadow: 0 0 5px rgba(0, 51, 102, 0.3);
+  outline: none;
+}
+
+button {
+  background-color: var(--navy);
+  color: var(--white);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--hover-blue);
+  box-shadow: 0 0 10px var(--accent-blue);
+}
+
+.info-message {
+  font-style: italic;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+/* 🔍 Search & Export */
+#searchInput {
+  width: 300px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+#exportCSVBtn {
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  background-color: var(--navy);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+#exportCSVBtn:hover {
+  background-color: var(--hover-blue);
+  box-shadow: 0 0 6px var(--accent-blue);
+}
+
+/* 📊 Table Styling */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.submissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.submissions-table th,
+.submissions-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.submissions-table th {
+  background-color: var(--accent-blue);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+/* 🏷️ Badges */
+.status-label {
+  background-color: #007bff;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+
+.version-label {
+  background-color: #ccc;
+  color: #333;
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+
+/* ⋮ Actions Icon */
+.actions-icon {
+  font-size: 1.2rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.action-btn {
+  font-size: 14px;
+  padding: 4px 6px;
+  border: none;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.action-btn:hover {
+  background-color: #d0eaff;
+}
+
+/* 🧊 Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#modalForm label {
+  display: flex;
+  justify-content: space-between;
+}
+
+#modalForm input[type="date"],
+#modalForm input[type="text"] {
+  width: 160px;
+  padding: 4px;
+}
+
+/* 📁 Grouped Layout */
+.station-header {
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+.drawing-header {
+  font-weight: bold;
+  background-color: #e8e8e8;
+}
+
+.action-form label {
+  display: block;
+  margin: 4px 0;
+}
+
+.station-block, .drawing-block {
+  border: 1px solid #ccc;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.station-header, .drawing-header {
+  background-color: #f0f0f0;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.version-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 12px;
+  border-top: 1px solid #eee;
+  background-color: #fff;
+  align-items: center;
+}
+
+.version-meta span {
+  margin-right: 12px;
+  font-size: 14px;
+}
+
+.version-label {
+  font-weight: bold;
+  color: #555;
+}
+
+/* ✅ Status Styles */
+.status {
+  padding: 2px 6px;
+  border-radius: 4px;}
